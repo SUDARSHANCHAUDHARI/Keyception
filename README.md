@@ -298,7 +298,7 @@ See [AGENTS.md](AGENTS.md) for repository-specific engineering rules and
 
 ## License
 
-Copyright © 2026 SudarshanTechLabs.
+Copyright © 2026 Sudarshan Kishor Chaudhari (SudarshanTechLabs).
 
 Keyception is released under the [MIT License](LICENSE). You may use, copy, modify,
 merge, publish, distribute, sublicense, and sell copies subject to the license terms.
@@ -307,7 +307,7 @@ merge, publish, distribute, sublicense, and sell copies subject to the license t
 
 ## About
 
-I'm Sudarshan Chaudhari, a Senior Quality Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
+I'm Sudarshan Kishor Chaudhari, a Senior Quality Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
 
 I have 13+ years of experience in software quality engineering, working across SaaS, fintech, gaming, web, mobile, cloud, and digital signage platforms. My background combines hands-on test automation with QA leadership, test strategy, CI/CD, release quality, production investigation, and cross-platform validation.
 
